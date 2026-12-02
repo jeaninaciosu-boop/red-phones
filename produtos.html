@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Red.Phones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Red.Phones</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+       
+        <section class="cadastro-section">
+            <h2 id="titulo-form">Cadastrar Novo Aparelho</h2>
+            <form id="form-produto">
+                <input type="hidden" id="produto-id">
+
+                <div>
+                    <label for="modelo">Modelo do iPhone:</label>
+                    <input type="text" id="modelo" placeholder="Ex: iPhone 17 Pro Max" required>
+                </div>
+
+                <div>
+                    <label for="armazenamento">Armazenamento:</label>
+                    <input type="text" id="armazenamento" placeholder="Ex: 256GB - Titânio" required>
+                </div>
+
+                <div>
+                    <label for="preco">Preço (R$):</label>
+                    <input type="number" id="preco" step="0.01" placeholder="Ex: 8499.00" required>
+                </div>
+
+                <button type="submit" id="btn-salvar">Salvar Produto</button>
+                <button type="button" id="btn-cancelar" style="display: none; background-color: #666;">Cancelar Edição</button>
+            </form>
+        </section>
+
+        <hr>
+
+      
+        <section class="produtos-section">
+            <h2>Catálogo de Aparelhos (Consulta)</h2>
+            
+            <div style="margin-bottom: 15px;">
+                <label for="campo-busca">Buscar aparelho:</label>
+                <input type="text" id="campo-busca" placeholder="Digite o modelo para filtrar...">
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Modelo</th>
+                        <th>Armazenamento</th>
+                        <th>Preço</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-produtos">
+                   
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Red.Phones.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
